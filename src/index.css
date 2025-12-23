@@ -1,0 +1,44 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 650px; */
+    background-color: aliceblue;
+}
+.qsdiv{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    /* width: 35%; */
+    height: 400px;
+    padding: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 5px;
+    color: rgb(52, 98, 113);
+}
+.qsdiv h2{
+    margin: 0px;
+    font-size: 40px;
+    color: rgb(6, 52, 67);
+}
+.textdiv{
+    width: 400px;
+    padding: 5px;
+    border: 0px;
+    margin: 10px;
+    background-color: aliceblue;
+}
+.btndiv{
+    width: 400px;
+    padding: 5px;
+    margin: 10px;
+    border: 0px;
+    border-radius: 5px;
+    background-color: rgb(249, 182, 57);
+    font-weight: bold;
+    font-size: 15px;
+}
